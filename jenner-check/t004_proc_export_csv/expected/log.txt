@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.emp_dept
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.emp_dept (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp1
+
+
+NOTE: Read 3 rows from work.emp_dept.
+NOTE: Wrote temp1 (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.final_data
+
+
+NOTE: Read 1 rows from temp1.
+NOTE: Wrote work.final_data (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.filtered
+
+
+NOTE: Read 1 rows from work.final_data.
+NOTE: Wrote work.filtered (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC EXPORT data=work.filtered outfile=./final_output.csv
+
+NOTE: Exported 1 rows to ./final_output.csv.

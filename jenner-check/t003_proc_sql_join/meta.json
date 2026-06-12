@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_proc_sql_join",
+  "source_file": "scripts/join_data.sas",
+  "source_blob_sha": "5848fcd20c86a0b03107365fdb0248d8a0c563cc",
+  "source_commit": "d52f0503b692361dd070252c36d6004e75cca3fb",
+  "tier": "real_data",
+  "notes": "The repo's PROC SQL left join (join_data.sas) run on its own, fed by load_data.sas's two DATA steps with the infile reads converted to inline datalines carrying the repo's actual employees.csv/departments.csv rows (the runner submits only the script). PROC SQL is verbatim. Output: 3 employees each carrying their dept_name (Alice/Charlie->HR, Bob->Engineering)."
+}

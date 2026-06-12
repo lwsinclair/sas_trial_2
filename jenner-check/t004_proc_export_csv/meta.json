@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_proc_export_csv",
+  "source_file": "scripts/export_data.sas",
+  "source_blob_sha": "81baba24792f66f3e813bc3f3f0a0a821e3c2beb",
+  "source_commit": "d52f0503b692361dd070252c36d6004e75cca3fb",
+  "tier": "real_data",
+  "notes": "The project's final stage: export_data.sas PROC EXPORT to CSV. Rebuilds the pipeline's filtered table from the repo's emp_dept shape via the repo macros + conditional_step, then runs PROC EXPORT verbatim with the outfile path made relative so final_output.csv returns as a run artifact. Exported CSV: header + Bob,Engineering,bonus 400 (the single surviving row)."
+}

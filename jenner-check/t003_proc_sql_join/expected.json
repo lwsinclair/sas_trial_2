@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T12:04:34Z",
+  "_captured_run_id": "r_019ebbb805b572d0b5d518652164adf1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Table work.emp_dept created",
+    "PROC PRINT completed: 3 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

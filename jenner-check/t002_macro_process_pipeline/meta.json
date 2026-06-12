@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_process_pipeline",
+  "source_file": "macros/combined_macros.sas",
+  "source_blob_sha": "4cfe8e07d676a7c098700dc5464587945786d918",
+  "source_commit": "d52f0503b692361dd070252c36d6004e75cca3fb",
+  "tier": "real_data",
+  "notes": "Exercises the repo's macro library (base_macros %filter_high_salary + bonus_macros %add_bonus, chained by combined_macros %process_pipeline) in isolation, with the global.sas config vars. Macro bodies verbatim from the repo; a 6-row mock staff table (inline datalines) drives them. Output: 3 of 6 staff kept (salary>3000) with bonus = salary*0.1 (400/520/610)."
+}

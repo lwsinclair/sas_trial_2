@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_full_pipeline",
+  "source_file": "scripts/main.sas",
+  "source_blob_sha": "bd92a953c2b19ff136b9e420bd87cb61205ccf90",
+  "source_commit": "d52f0503b692361dd070252c36d6004e75cca3fb",
+  "tier": "real_data",
+  "notes": "main.sas's %include chain inlined in order (global config, load_data, join_data, combined_macros->base+bonus+process_pipeline, process_data, conditional_step). load_data's two infile reads converted to inline datalines carrying the repo's actual employees.csv/departments.csv rows (the runner submits only the script). All DATA steps, the PROC SQL left join, and macro logic unchanged. PROC EXPORT replaced with PROC PRINT to surface the final filtered table. Result: Bob (salary 4000>3000, bonus 400>200) is the single surviving row."
+}

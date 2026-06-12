@@ -1,0 +1,7 @@
+                                 process_pipeline: salary > 3000, bonus = salary * 0.1                                  
+
+  Obs  ID  NAME  AGE  SALARY  DEPT_ID  BONUS
+    1   2  Bob    28    4000        2    400
+    2   4  Dana   41    5200        3    520
+    3   6  Fay    29    6100        3    610
+

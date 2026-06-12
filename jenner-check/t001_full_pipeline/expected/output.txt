@@ -1,0 +1,5 @@
+                                 Filtered: salary > threshold, with bonus, bonus > 200                                  
+
+  Obs  ID  NAME  AGE  SALARY  DEPT_ID    DEPT_NAME  BONUS
+    1   2  Bob    28    4000        2  Engineering    400
+

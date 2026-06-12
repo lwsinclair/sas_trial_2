@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T12:02:24Z",
+  "_captured_run_id": "r_019ebbb59b2c7010bc8810e73c9de3d4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote work.filtered (1 rows",
+    "Exported 1 rows to ./final_output.csv"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
